@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Законодательный дайджест Нанолек</title>
+  <meta name="description" content="Ежемесячный обзор законодательных инициатив и регуляторных изменений для бизнеса Нанолек">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+  <a class="skip" href="#main">К содержанию</a>
+  <header class="topbar">
+    <div class="wrap topbar__row">
+      <a class="brand" href="#/" aria-label="На главную">
+        <span class="brand__mark">НАНОЛЕК</span>
+        <span class="brand__sub">Законодательный дайджест</span>
+      </a>
+      <form class="search" id="searchForm" role="search">
+        <svg class="search__icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input id="searchInput" type="search" placeholder="Поиск по всем выпускам: МДЛП, 1556, GMP…" aria-label="Поиск по всем выпускам" autocomplete="off">
+      </form>
+      <nav class="topnav" aria-label="Основная навигация">
+        <a href="#/archive" data-nav="archive">Архив</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="wrap" tabindex="-1">
+    <div id="view" aria-live="polite">
+      <p class="loading">Загрузка…</p>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer__row">
+      <span>Ежемесячный обзор инициатив и регуляторных изменений. Материал носит информационный характер; первоисточники — по ссылкам в карточках.</span>
+    </div>
+  </footer>
+
+  <div id="printRoot" class="print-root" aria-hidden="true"></div>
+  <script src="assets/app.js" defer></script>
+</body>
+</html>
