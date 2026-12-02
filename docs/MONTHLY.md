@@ -41,7 +41,7 @@
       "items": [
         {
           "title": "Короткое название инициативы",
-          "status": "in_force | project | bill | discussion | info | none",
+          "status": "in_force | adopted | project | bill | discussion | info | none",
           "priority": "action | monitor | info",
           "stage": "Инициатива и стадия",
           "happened": "Что произошло",
@@ -58,4 +58,4 @@
 }
 ```
 
-Значения статусов: `in_force` — действует; `project` — проект НПА; `bill` — законопроект в Госдуме; `discussion` — обсуждение (ОРВ, ЕЭК); `info` — информационно (позиции ведомств, новости); `none` — изменений нет.
+Значения статусов: `in_force` — действует; `adopted` — принят (подписан), но ещё не вступил в силу; `project` — проект НПА; `bill` — законопроект в Госдуме; `discussion` — обсуждение (ОРВ, ЕЭК); `info` — информационно (позиции ведомств, новости); `none` — изменений нет.

@@ -2,7 +2,7 @@
 // Запускается в CI на каждый pull request и перед деплоем.
 import { readFileSync, readdirSync } from "node:fs";
 
-const STATUSES = ["in_force", "project", "bill", "discussion", "info", "none"];
+const STATUSES = ["in_force", "adopted", "project", "bill", "discussion", "info", "none"];
 const PRIORITIES = ["action", "monitor", "info"];
 const ITEM_FIELDS = ["title", "status", "priority", "stage", "happened", "impact", "timing", "action", "sources"];
 const ISO = /^\d{4}-\d{2}-\d{2}$/;

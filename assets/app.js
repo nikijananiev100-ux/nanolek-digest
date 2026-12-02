@@ -8,6 +8,7 @@
 
   const STATUS = {
     in_force: "Действует",
+    adopted: "Принят, не вступил",
     project: "Проект",
     bill: "Законопроект",
     discussion: "Обсуждение",

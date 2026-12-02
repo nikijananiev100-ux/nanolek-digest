@@ -22,6 +22,7 @@
   --chip-bill-bg: #F7E3F1;    --chip-bill-fg: #7A2D62;
   --chip-disc-bg: #E8ECF0;    --chip-disc-fg: #38425C;
   --chip-info-bg: #EEF0F3;    --chip-info-fg: #4C5670;
+  --chip-adopted-bg: #FDEFD3; --chip-adopted-fg: #7A4A00;
 
   --prio-action: #202D56;
   --prio-monitor: #66B2E4;
@@ -51,6 +52,7 @@
     --chip-bill-bg: #43233A;    --chip-bill-fg: #F3D9EC;
     --chip-disc-bg: #263150;    --chip-disc-fg: #D3D9E6;
     --chip-info-bg: #232C45;    --chip-info-fg: #B7BFD2;
+    --chip-adopted-bg: #4A3712; --chip-adopted-fg: #FBE3B0;
 
     --prio-action: #66B2E4;
     --prio-monitor: #3F7FAE;
@@ -204,6 +206,7 @@ td a:hover { text-decoration: underline; }
 .chips { display: flex; gap: 6px; flex-wrap: wrap; }
 .chip { display: inline-flex; align-items: center; height: 24px; padding: 0 10px; border-radius: 999px; font-size: 12px; font-weight: 600; white-space: nowrap; }
 .chip--in_force { background: var(--chip-in-force-bg); color: var(--chip-in-force-fg); }
+.chip--adopted { background: var(--chip-adopted-bg); color: var(--chip-adopted-fg); }
 .chip--project { background: var(--chip-project-bg); color: var(--chip-project-fg); }
 .chip--bill { background: var(--chip-bill-bg); color: var(--chip-bill-fg); }
 .chip--discussion { background: var(--chip-disc-bg); color: var(--chip-disc-fg); }
