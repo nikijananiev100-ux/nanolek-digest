@@ -4,7 +4,7 @@ import { readFileSync, readdirSync } from "node:fs";
 
 const STATUSES = ["in_force", "adopted", "project", "bill", "discussion", "info", "none"];
 const PRIORITIES = ["action", "monitor", "info"];
-const ITEM_FIELDS = ["title", "status", "priority", "stage", "happened", "impact", "timing", "action", "sources"];
+const ITEM_FIELDS = ["title", "status", "priority", "stage", "happened", "impact", "timing", "sources"];
 const ISO = /^\d{4}-\d{2}-\d{2}$/;
 
 const errors = [];
@@ -46,6 +46,7 @@ for (const id of files) {
     (sec.items || []).forEach((it, i) => {
       const w = `${where} › ${sid}[${i}]`;
       for (const k of ITEM_FIELDS) if (it[k] == null || it[k] === "") err(w, `нет поля ${k}`);
+      if ("action" in it) err(w, "поле action («Рекомендуемое действие») больше не используется — удалите его");
       if (it.status && !STATUSES.includes(it.status)) err(w, `status "${it.status}" — допустимо: ${STATUSES.join(", ")}`);
       if (it.priority && !PRIORITIES.includes(it.priority)) err(w, `priority "${it.priority}" — допустимо: ${PRIORITIES.join(", ")}`);
       (it.sources || []).forEach((s, j) => {
