@@ -136,17 +136,19 @@ main.wrap { padding-top: 32px; padding-bottom: 64px; outline: none; }
 /* ---------- Summary ---------- */
 .lead {
   background: var(--surface); border-radius: var(--radius); box-shadow: var(--shadow);
-  padding: 24px; font-size: 18px; line-height: 1.6; border-left: 4px solid var(--blue);
+  padding: 24px; font-size: 18px; line-height: 1.6;
 }
+@media (prefers-color-scheme: light) { .lead { background: var(--navy); color: #fff; box-shadow: none; } }
 @media (min-width: 720px) { .lead { padding: 28px 32px; font-size: 19px; } }
 .block { margin-top: 36px; }
 .block > h2 { font-size: 22px; margin-bottom: 14px; }
 .prio { display: grid; gap: 14px; }
 @media (min-width: 860px) { .prio { grid-template-columns: repeat(3, 1fr); } }
-.prio__col { background: var(--surface); border-radius: var(--radius); padding: 20px; box-shadow: var(--shadow); border-top: 4px solid var(--prio-info); }
-.prio__col--action { border-top-color: var(--prio-action); }
-.prio__col--monitor { border-top-color: var(--prio-monitor); }
-.prio__col h3 { font-size: 15px; margin-bottom: 10px; }
+.prio__col { background: var(--surface); border-radius: var(--radius); padding: 20px; box-shadow: var(--shadow); --dot: var(--prio-info); }
+.prio__col--action { --dot: var(--prio-action); }
+.prio__col--monitor { --dot: var(--prio-monitor); }
+.prio__col h3 { font-size: 15px; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; }
+.prio__col h3::before { content: ""; width: 10px; height: 10px; border-radius: 50%; background: var(--dot); flex: none; }
 .prio__col ul { margin: 0; padding-left: 18px; }
 .prio__col li + li { margin-top: 8px; }
 
@@ -194,11 +196,9 @@ td a:hover { text-decoration: underline; }
 .cards { display: grid; gap: 20px; }
 .card {
   background: var(--surface); border-radius: var(--radius); box-shadow: var(--shadow);
-  padding: 22px; border-left: 4px solid var(--prio-info);
+  padding: 22px;
 }
 @media (min-width: 720px) { .card { padding: 28px 32px; } }
-.card--action { border-left-color: var(--prio-action); }
-.card--monitor { border-left-color: var(--prio-monitor); }
 .card__head { display: flex; flex-wrap: wrap; gap: 10px 16px; align-items: flex-start; justify-content: space-between; margin-bottom: 18px; }
 .card__head h3 { font-size: 20px; flex: 1 1 320px; }
 .chips { display: flex; gap: 6px; flex-wrap: wrap; }
